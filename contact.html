@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Future Tech | Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Bright Future <span>Tech</span></h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Startup</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="business.html">Business Model</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="container">
+
+  <h2 class="section-title">Contact Us</h2>
+  <p class="section-subtitle">Get in touch for services, partnerships, or investment opportunities.</p>
+
+  <div class="contact-grid">
+
+    <div class="contact-info-box">
+      <h3>Reach Us Directly</h3>
+
+      <div class="contact-item">
+        <span class="icon">📧</span>
+        <div>
+          <strong>Email</strong><br>
+          <a href="mailto:raboisenate4@gmail.com">raboisenate4@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="icon">📞</span>
+        <div>
+          <strong>Phone / WhatsApp</strong><br>
+          <a href="tel:+26656177575">+266 5617 7575</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="icon">📍</span>
+        <div>
+          <strong>Location</strong><br>
+          Maseru, Lesotho
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="icon">🕐</span>
+        <div>
+          <strong>Business Hours</strong><br>
+          Mon–Fri: 8:00 AM – 5:00 PM
+        </div>
+      </div>
+
+      <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.15); margin: 22px 0;">
+
+      <h3>For Investors</h3>
+      <p style="font-size: 0.88rem; color: #93c5fd;">Pitch deck, financial projections, and NDA-protected discussions available on request.</p>
+    </div>
+
+    <div>
+      <h3 style="font-size: 1.1rem; color: #1e3a8a; margin-bottom: 20px; font-weight: 700;">Send Us a Message</h3>
+
+      <form action="#" method="post" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Thabo Mokoena" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="e.g. thabo@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject *</label>
+          <input type="text" id="subject" name="subject" placeholder="e.g. Website Development Inquiry" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message *</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project or interest..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message →</button>
+      </form>
+
+      <div id="success-msg" style="display:none; background:#ecfdf5; border:1px solid #10b981; padding:14px; margin-top:14px; color:#065f46; font-weight:600;">
+        ✅ Thank you! Your message has been sent. We will get back to you within 24 hours.
+      </div>
+    </div>
+
+  </div>
+
+  <h2 class="section-title" style="margin-top: 44px;">Frequently Asked Questions</h2>
+  <p class="section-subtitle">Quick answers to common questions.</p>
+
+  <div class="card-grid">
+    <div class="card">
+      <h3>How long does a website take?</h3>
+      <p>Most websites are completed within 7–14 business days depending on complexity.</p>
+    </div>
+    <div class="card">
+      <h3>Do you offer payment plans?</h3>
+      <p>Yes — 50% deposit upfront, 50% on delivery. Monthly billing for retainer services.</p>
+    </div>
+    <div class="card">
+      <h3>Do you work with international clients?</h3>
+      <p>Absolutely. We work across Southern Africa and accept bank transfers and mobile money.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p><strong>Bright Future Tech</strong> — Maseru, Lesotho</p>
+  <p>📧 <a href="mailto:raboisenate4@gmail.com">raboisenate4@gmail.com</a> &nbsp;|&nbsp; 📞 <a href="tel:+26656177575">+266 5617 7575</a></p>
+  <p style="margin-top:8px;">© 2026 Bright Future Tech. All rights reserved.</p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('success-msg').style.display = 'block';
+    e.target.reset();
+    window.scrollTo({ top: document.getElementById('success-msg').offsetTop - 80, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
